@@ -1,0 +1,36 @@
+# Python virtual environment
+/venv/
+/env/
+/.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# .tfvars files should not be committed if they contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are meant to be used locally
+*.override.tf
+*.override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plugin directory
+.terraform/
+
+# Terraform crash logs
+crash.log
+crash.*.log
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.backup
+**/*.tfplan
